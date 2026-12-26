@@ -5,7 +5,7 @@ Public test key for the **LetAgent API** (OpenAI-compatible, https://letagent.ne
 - **Base URL:** `https://api.letagent.net/v1`
 - **Model:** `deepseek-v4.1-flash-1214` only
 - **Credit:** $2.00 started on the key (plenty for tests)
-- **Price at provider cost (no markup, GetVibe rates):**
+- **Price at provider cost (no markup,loxam):**
   - input: $0.0185 / 1M tokens
   - output: $0.0629 / 1M tokens
   - cached input: $0.003032 / 1M tokens
